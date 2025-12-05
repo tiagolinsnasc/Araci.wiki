@@ -30,6 +30,6 @@ Ferramentas auxiliares:
 
 * [Gimp](https://www.gimp.org/) (Editor de Imagens)
 * [Inkscape](https://inkscape.org/) (Editor de Imagens vetoriais)
-* [Universal LPC Spritesheet Generator](https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/)
+* [Universal LPC Spritesheet Generator](https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/) (Gerador de personagens)
 
 ***
