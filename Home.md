@@ -1,8 +1,5 @@
 # **Descrição**
 
-<p style="text-indent: 2em;">Parágrafo com recuo usando HTML.</p>
-
-
 Araci será um jogo de plataforma 2D com narrativa ambiental, inspirado em estilos
 clássicos como os de Super Mario e Donkey Kong, mas com temática indígena e foco em
 preservação da natureza.
@@ -24,6 +21,10 @@ ativamente da resistência contra forças destrutivas.
 O gênero mistura plataforma com aventura leve. A experiência esperada é dinâmica,
 acessível e envolvente, com destaque para a ambientação brasileira, os grafismos indígenas
 e a mensagem de conscientização ecológica.
+
+# **Desenvolvimento**
+
+O desenvolvimento está sendo feito com a plataforma Godot 4.5.1 (`https://godotengine.org/`).
 
 
 ***
