@@ -1,10 +1,11 @@
 # **Descrição**
 
-<p style="text-indent: 2em;">
+<p style="text-indent: 2em;">Parágrafo com recuo usando HTML.</p>
+
+
 Araci será um jogo de plataforma 2D com narrativa ambiental, inspirado em estilos
 clássicos como os de Super Mario e Donkey Kong, mas com temática indígena e foco em
 preservação da natureza.
-</p>
 
 O jogador controla Araci, uma jovem guerreira do Povo Jaguara, que percorre
 diferentes fases em ambientes variados – floresta, aldeia, serras, zonas industriais e cidade
