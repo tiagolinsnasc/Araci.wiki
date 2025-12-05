@@ -24,7 +24,12 @@ e a mensagem de conscientização ecológica.
 
 # **Desenvolvimento**
 
-O desenvolvimento está sendo feito com a plataforma [Godot 4.5.1](`https://godotengine.org/`).
+O desenvolvimento está sendo feito com a plataforma [Godot 4.5.1](https://godotengine.org/).
 
+Ferramentas auxiliares:
+
+* [Gimp](https://www.gimp.org/) (Editor de Imagens)
+* [Inkscape](https://inkscape.org/) (Editor de Imagens vetoriais)
+* [Universal LPC Spritesheet Generator](https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/)
 
 ***
